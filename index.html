@@ -1,0 +1,33 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Student Verification — Training</title>
+<style>
+body{margin:0;background:#e5edf5;font-family:Arial;color:#303840}.banner{background:#8b0000;color:white;text-align:center;padding:10px;font-weight:bold}
+.wrap{max-width:560px;margin:auto;padding:18px 14px}.head{text-align:center}.mark{margin:auto;width:68px;height:68px;border:2px solid #333;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:bold}.head h1{font-size:25px;font-weight:500}.head p{font-size:20px}
+.card{background:white;border-radius:6px;box-shadow:0 2px 6px #0002;margin:18px 0;overflow:hidden}.profile{text-align:center;padding:25px}.avatar{width:150px;height:150px;margin:auto;border-radius:50%;background:#e9eef3;display:flex;align-items:center;justify-content:center;font-size:60px}.name{font-size:24px;margin-top:14px}.title{background:#1388d4;color:white;text-align:center;padding:14px;font-size:19px;font-style:italic}
+.row{display:flex;justify-content:space-between;gap:15px;padding:13px 20px;border-bottom:1px solid #ddd;font-size:17px}.value{color:#68737d;text-align:right}.emergency{padding:18px 20px}.controls{padding:18px}.controls label{display:block;font-weight:bold;margin-top:10px}.controls input{width:100%;padding:11px;margin-top:5px;border:1px solid #bbc5ce;border-radius:5px;font-size:16px;box-sizing:border-box}button{width:100%;margin-top:15px;padding:12px;border:0;border-radius:5px;background:#1388d4;color:white;font-weight:bold;font-size:16px}.note{font-size:12px;color:#555;text-align:center;margin-top:12px;line-height:1.45}
+</style></head><body>
+<div class="banner">TRAINING • NOT AN OFFICIAL IIT BOMBAY PAGE</div>
+<div class="wrap">
+<div class="head"><div class="mark">T</div><h1>Student Verification</h1><p>Training Interface</p></div>
+<div class="card"><div class="profile"><div class="avatar">👤</div><div class="name" id="nameOut">Priyesh Kumar</div></div>
+<div class="title">STUDENT — TRAINING</div>
+<div class="row"><span>Branch</span><span class="value" id="branchOut">Computer Science and Engineering</span></div>
+<div class="row"><span>Course</span><span class="value" id="courseOut">Bachelors in Technology</span></div>
+<div class="row"><span>Hostel</span><span class="value" id="hostelOut">H4-2684</span></div></div>
+<div class="card"><div class="row"><span>Roll No.</span><span class="value" id="rollOut">25N0234</span></div>
+<div class="row"><span>Age</span><span class="value" id="ageOut">20</span></div><div class="row"><span>Validity</span><span class="value">TRAINING ONLY</span></div></div>
+<div class="card emergency"><h2>Emergency Contact</h2><p><b>Training emergency reference</b><br>IIT Bombay: 98333 37979 / 38989</p></div>
+<div class="card controls"><h2>Change Training Details</h2>
+<label>Name<input id="name" value="Priyesh Kumar"></label>
+<label>Branch<input id="branch" value="Computer Science and Engineering"></label>
+<label>Course<input id="course" value="Bachelors in Technology"></label>
+<label>Hostel<input id="hostel" value="H4-2684"></label>
+<label>Roll No.<input id="roll" value="25N0234"></label>
+<label>Age<input id="age" value="20"></label>
+<button onclick="update()">Update Training Preview</button>
+<div class="note">This is a training interface and does not verify or represent any real institutional record.</div></div>
+</div>
+<script>
+function update(){[['name','nameOut'],['branch','branchOut'],['course','courseOut'],['hostel','hostelOut'],['roll','rollOut'],['age','ageOut']].forEach(x=>document.getElementById(x[1]).textContent=document.getElementById(x[0]).value||'—');}
+</script></body></html>
